@@ -481,3 +481,11 @@ MyPoteto 再次制定计划
 **人负责目标，Bot 负责协调，Agent 负责决策与执行，Skills 提供方法，项目承载工程能力。**
 
 这就是我目前最推荐的 Orca 协作架构。
+
+------------
+Task-oriented（面向任务）：直接找项目 Agent。
+Responsibility-oriented（面向职责）：交给 supperBot。
+Independent Review（独立评审）：找 MyPoteto。
+以后决定是否使用 Bot 时，只需要问自己一个问题：
+
+如果去掉 Bot，这件事情还有哪些工作必须由我亲自持续跟进？
