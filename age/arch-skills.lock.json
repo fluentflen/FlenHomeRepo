@@ -1,0 +1,39 @@
+{
+  "version": "0.5.0-age.5",
+  "diagramRoot": "docs/architecture/.arch",
+  "repository": "liupengfeiCk/arch-model",
+  "revision": "565a0881e3328f9ad67d04aae1c8c120ec27eb90",
+  "upstreamVersion": "0.5.0",
+  "license": "MIT",
+  "skills": {
+    "age-arch-modeling": {
+      "path": "age-arch-modeling/SKILL.md",
+      "sha256": "a67a445593e7343e474663979a6f87a52879ac5d7ec647307d4d56f7ec9398cf",
+      "licenseSha256": "a3edd59c815dc53d105e5f8e702ff29f13fb1f0daa04b557237c7cdc1d55e6f4",
+      "upstreamPath": "data/skills/arch-modeling/SKILL.md",
+      "upstreamSha256": "35d7b27ab472bca42fd43b37a344c3ae7ef287981f79c0a43714508816a4a9b9",
+      "resources": {
+        "references/diagrams.md": "798b0c2af8a7cc090a23365b587560251a348be9e299658e3df58dc15f96a3f0",
+        "references/skill.lock.json": "1fc2d784ce401e7d934520bc12a5003d335a98359560dc3d6c66ad8b919c5e0a"
+      }
+    },
+    "age-arch-evolve": {
+      "path": "age-arch-evolve/SKILL.md",
+      "sha256": "146926ce52ae337cb2245baf5f3746ff90db642cae8fa711a2f083c8dafbe3db",
+      "licenseSha256": "a3edd59c815dc53d105e5f8e702ff29f13fb1f0daa04b557237c7cdc1d55e6f4",
+      "upstreamPath": "data/skills/arch-evolve/SKILL.md",
+      "upstreamSha256": "d872577611ed374e0a6bcd17eef2fe94a26f830aafc754228c10b1dfcd8bef45",
+      "resources": {
+        "references/diagrams.md": "798b0c2af8a7cc090a23365b587560251a348be9e299658e3df58dc15f96a3f0",
+        "references/skill.lock.json": "6d8f044663f96c45c80d70b376be19ee6b75cfe7fb254eadcb462db7b11c4eb9"
+      }
+    }
+  },
+  "hashMode": "sha256-utf8-lf",
+  "diagramRootPolicy": [
+    "project-declaration",
+    "unique-existing",
+    "new-age-default"
+  ],
+  "rawBase": "https://raw.githubusercontent.com/liupengfeiCk/arch-model"
+}
